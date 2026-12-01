@@ -63,6 +63,20 @@ other.
 operator is the best. Among the 18 (metric, dataset) slots where a model was evaluated
 (FLIR 8, TNO 5, RoadScene 5), the model won **zero**.
 
+![metrics dominated by training-free operators](_audit/metric_zoo_heat.png)
+
+*Each column is one metric; the cell marked is the winner. The point of the figure is
+that the winners are spread across different rows — no single operator, and in particular
+no trained network, is consistently best.*
+
+![what the trivial operators look like](_audit/ops_panel.png)
+
+*The competing training-free operators, as images.*
+
+![winner per metric across three datasets](_audit/three_datasets.png)
+
+*Winner per metric on FLIR / TNO / RoadScene: 12 stable, 6 flip.*
+
 12 of the 18 have a dataset-stable winner, and each has a closed-form reason:
 
 | metric | winner | why it must win |
