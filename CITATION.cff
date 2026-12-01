@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+authors:
+  - name: "irvis_kmod contributors"
+title: "What does the standard IR/VIS fusion objective actually optimise?"
+abstract: >-
+  A measurement study of the standard unsupervised infrared/visible image fusion
+  objective and of the 18 no-reference metrics commonly used to evaluate it. The
+  objective has a closed-form optimum reachable by a two-line operator; a 3218-parameter
+  network is reproduced by a 1-parameter fit at R^2 = 0.9996, and trained models have a
+  1.9-2.1x higher loss than that optimum. Each of the 18 metrics is topped by a
+  zero-parameter operator, with the winners spread across 8 different operators.
+version: "0.1.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/<user>/irvis_kmod"

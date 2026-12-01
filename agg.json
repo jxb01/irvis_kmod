@@ -1,0 +1,200 @@
+{
+ "aligned|ir_only": {
+  "r2_lit": 0.5855282319737076,
+  "r2_lit_sd": 0.009763233363180746,
+  "rec_dark": 0.9859255074609421,
+  "iou": 0.9552070713093083,
+  "params": 3182,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 6.0
+ },
+ "aligned|vis_only": {
+  "r2_lit": 0.7803391315580721,
+  "r2_lit_sd": 0.0031067644664050658,
+  "rec_dark": 0.0,
+  "iou": 6.765671619479706e-05,
+  "params": 3182,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 5.65
+ },
+ "aligned|static": {
+  "r2_lit": 0.8368112784168851,
+  "r2_lit_sd": 0.010525472150727688,
+  "rec_dark": 0.9915260840768302,
+  "iou": 0.9536687092132154,
+  "params": 3182,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 5.55
+ },
+ "aligned|static26": {
+  "r2_lit": 0.8533587431112946,
+  "r2_lit_sd": 0.008616789934323243,
+  "rec_dark": 0.9938442357891456,
+  "iou": 0.967897761372466,
+  "params": 14172,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 9.6
+ },
+ "aligned|xattn": {
+  "r2_lit": 0.8407409484546922,
+  "r2_lit_sd": 0.01748005362114058,
+  "rec_dark": 0.9836268360151167,
+  "iou": 0.9443730572971898,
+  "params": 4022,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 85.7
+ },
+ "aligned|film": {
+  "r2_lit": 0.8561000514551085,
+  "r2_lit_sd": 0.001395398145703275,
+  "rec_dark": 0.983363852417501,
+  "iou": 0.9406181286224105,
+  "params": 4238,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": 0.5280244573950768,
+  "sec": 110.25
+ },
+ "aligned|kmod4": {
+  "r2_lit": 0.8622867038473148,
+  "r2_lit_sd": 0.00876996127191515,
+  "rec_dark": 0.9870845833170998,
+  "iou": 0.9560959587254843,
+  "params": 14342,
+  "coef_cv": 0.9903607662518774,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 119.15
+ },
+ "aligned|kmod4c": {
+  "r2_lit": 0.8490384658180412,
+  "r2_lit_sd": 0.007437142641225469,
+  "rec_dark": 0.9911559590135193,
+  "iou": 0.9677965551682275,
+  "params": 14342,
+  "coef_cv": 0.9537835646296793,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 108.7
+ },
+ "aligned|warp": {
+  "r2_lit": 0.8435049340385923,
+  "r2_lit_sd": 0.005915207467841743,
+  "rec_dark": 0.9867144582537889,
+  "iou": 0.9389943837246635,
+  "params": 6458,
+  "coef_cv": NaN,
+  "flow": 0.1048401421867311,
+  "gamma": NaN,
+  "sec": 104.6
+ },
+ "misaligned|ir_only": {
+  "r2_lit": 0.5868664749091816,
+  "r2_lit_sd": 0.006826268335073271,
+  "rec_dark": 0.9855835010060363,
+  "iou": 0.9514516171914513,
+  "params": 3182,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 8.65
+ },
+ "misaligned|vis_only": {
+  "r2_lit": 0.5141133962083924,
+  "r2_lit_sd": 0.0028458647375464996,
+  "rec_dark": 0.0,
+  "iou": 0.0,
+  "params": 3182,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 9.05
+ },
+ "misaligned|static": {
+  "r2_lit": 0.6679473925849106,
+  "r2_lit_sd": 0.008502548312431746,
+  "rec_dark": 0.9874245472837022,
+  "iou": 0.9491642025114537,
+  "params": 3182,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 7.65
+ },
+ "misaligned|static26": {
+  "r2_lit": 0.6878643775276797,
+  "r2_lit_sd": 0.002384143376836012,
+  "rec_dark": 0.9920824949698189,
+  "iou": 0.9670168388040721,
+  "params": 14172,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 13.350000000000001
+ },
+ "misaligned|xattn": {
+  "r2_lit": 0.671136913673839,
+  "r2_lit_sd": 0.0070649716716284505,
+  "rec_dark": 0.987645875251509,
+  "iou": 0.9481160898145327,
+  "params": 4022,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 100.1
+ },
+ "misaligned|film": {
+  "r2_lit": 0.6663721622952375,
+  "r2_lit_sd": 0.0013822175664902625,
+  "rec_dark": 0.989195171026157,
+  "iou": 0.9442770220120364,
+  "params": 4238,
+  "coef_cv": NaN,
+  "flow": NaN,
+  "gamma": 0.353132925927639,
+  "sec": 89.35
+ },
+ "misaligned|kmod4": {
+  "r2_lit": 0.6984413866719574,
+  "r2_lit_sd": 0.004822086559460093,
+  "rec_dark": 0.9890945674044265,
+  "iou": 0.9644669887898162,
+  "params": 14342,
+  "coef_cv": 1.0064530292752263,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 78.85
+ },
+ "misaligned|kmod4c": {
+  "r2_lit": 0.6774254394471984,
+  "r2_lit_sd": 0.00717963878038802,
+  "rec_dark": 0.9922032193158954,
+  "iou": 0.9622168091366038,
+  "params": 14342,
+  "coef_cv": 0.9192464846571504,
+  "flow": NaN,
+  "gamma": NaN,
+  "sec": 78.25
+ },
+ "misaligned|warp": {
+  "r2_lit": 0.6795481102291805,
+  "r2_lit_sd": 4.6089151843453635e-05,
+  "rec_dark": 0.9832293762575453,
+  "iou": 0.9388067829489861,
+  "params": 6458,
+  "coef_cv": NaN,
+  "flow": 0.3051832327619195,
+  "gamma": NaN,
+  "sec": 87.75
+ }
+}

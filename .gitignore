@@ -1,0 +1,16 @@
+# data (never commit; dl.py and realdata.py rebuild them)
+data_raw/
+data_cache/
+*.part
+
+# run artefacts
+logs/
+__pycache__/
+*.pyc
+_t*.json
+smoke*.json
+
+# figures produced by the audit
+_audit/*.png
+_audit/*.npz
+*.npz
