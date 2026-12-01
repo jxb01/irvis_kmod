@@ -11,6 +11,5 @@ _t*.json
 smoke*.json
 
 # figures produced by the audit
-_audit/*.png
 _audit/*.npz
 *.npz
