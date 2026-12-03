@@ -130,6 +130,53 @@ JEPA loses on the fine-grained task because its prediction target is the *shared
 component, which is exactly not the discriminative one; at 128x128 there is also little
 unpredictable detail worth discarding.
 
+
+## 3.5 Kernel generation: 15 variants, and why the line is closed
+
+`docs/kernel-generation-line.md` (Chinese) records a separate investigation: should the
+convolution kernel be generated per location (or per image) instead of being a fixed
+parameter? Fifteen variants were measured on a box-regression task with IoU (never the
+no-reference fusion metrics):
+
+| variant | result | baseline |
+|---|---|---|
+| one conv repeated 4x | **0.704 AUC** | 0.678 (once) / 0.702 (4 distinct layers) |
+| kernel regenerated each iteration | 0.688 / 0.080 IoU | 0.704 / 0.080 |
+| convolve only at selected locations | 0.665-0.695 | 0.704 |
+| build receptive field, then adapt | 0.678-0.695 | 0.682-0.701 |
+| hypernetwork capacity x37 | +0.003 | - |
+| softmax(Q K^T) over a fixed dictionary | 0.0532 | 0.0532 |
+| one predicted kernel per image | 0.0397 | 0.0575 |
+| two-stage (optimise kernels, then regress them) | 0.034 | 0.045 (constant field) |
+| dense per-location supervision, 3 seeds | 0.0454 +- 0.0116 | 0.0416 +- 0.0034 |
+
+The decisive measurement is an oracle decomposition: freeze the model, and optimise
+different things per validation image.
+
+| what is optimised per image | free values | IoU |
+|---|---|---|
+| nothing | 0 | 0.070 |
+| the full per-location kernel field | 4096 | 0.642 |
+| the head only | ~20 | 0.136 |
+| **the four box numbers only** | **4** | **0.751** |
+| the kernel field from **another** image | 0 | **0.021** |
+
+Fitting four numbers beats fitting 4096, and the field does not transfer at all, so the
+oracle was measuring **label fitting**, not a useful filter.
+
+Diagnosis: the box label gives 4 constraints on a 4096-value field, so the kernel is
+**unidentifiable** — a 4092-dimensional null space, and each image lands at a different
+arbitrary point in it. Along the way: the receptive field grows exactly one pixel of
+radius per application (2, 3, 5, 9 for 1, 2, 4, 8 applications, identical for shared and
+distinct weights); the basis convs receive only 2.8% of the gradient energy while the
+coefficient net gets 14.3%, so it is not gradient starvation of "attention"; the demand
+is nearly rank-1 (96.9%) and a 4-dimensional basis could cover 99.5% of it, yet the
+learned basis covers 21.5% and the produced kernel is orthogonal to the demand
+(cos -0.037).
+
+The line is closed for this task. It would only reopen by changing the ratio of
+constraints to freedoms: a dense task, a synthetic task where the true kernel is known,
+or much stronger dense supervision than the mIoU 0.06 reached here.
 ## 4. Red lines — what this does NOT establish
 
 Copied from `_audit/CONCLUSIONS.md`, because these are the claims a reader will test:
